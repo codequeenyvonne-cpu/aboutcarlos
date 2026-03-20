@@ -26,3 +26,23 @@
    **`https://codequeenyvonne-cpu.github.io/aboutcarlos/`**
 
 `testtwo.html` now redirects to `index.html` so old links still work.
+
+## Baby Carlos portfolio (design)
+
+- **Fonts:** Fraunces + Plus Jakarta Sans (Google Fonts).
+- **Icons:** Font Awesome 6 (CDN).
+- **Motion:** CSS animations + `portfolio.js` scroll reveal (respects `prefers-reduced-motion`).
+
+### Matching photos to people
+
+Family cards use these files by default (edit `index.html` if a label doesn’t match the picture):
+
+| Role | Image file |
+|------|------------|
+| Carlos (hero) | `image.jpeg` |
+| Family together | `1000217426.jpg.jpeg` |
+| Dad | `1000217505.jpg.jpeg` |
+| Mum | `1000217521.jpg.jpeg` |
+| Grandfather | `image 3.jpeg` |
+| Grandmother | `image 4.jpeg` |
+| More moments | `image2.jpeg`, `image 6.jpeg`, `lmage 5.jpeg`, `image.jpg` |
