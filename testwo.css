@@ -1,155 +1,117 @@
 /* General reset */
-body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #f4f4f9;
-    color: #333;
+* {
+  box-sizing: border-box;
 }
 
-/* Header */
-header {
-    background: linear-gradient(to right, #4facfe, #00f2fe);
-    color: white;
-    text-align: center;
-    padding: 2rem 1rem;
-    background-image: url( image2/background.jpeg);
-}/* General reset */
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #f4f4f9;
-    color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
 }
 
-/* Header */
+/* Header — uses image2.jpeg at repo root (there is no image2/ folder on GitHub) */
 header {
-    background: linear-gradient(to right, #4facfe, #00f2fe);
-    color: white;
-    text-align: center;
-    padding: 2rem 1rem;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  background: linear-gradient(
+      to right,
+      rgba(79, 172, 254, 0.88),
+      rgba(0, 242, 254, 0.88)
+    ),
+    url("image2.jpeg") center / cover no-repeat;
+}
+
+header .container {
+  margin-bottom: 0.5rem;
+}
+
+header .logo {
+  max-height: 100px;
+  width: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  object-fit: cover;
 }
 
 header h1 {
-    margin: 0;
-    font-size: 2.5rem;
+  margin: 0.5rem 0 0;
+  font-size: 2.5rem;
 }
 
 header p {
-    font-size: 1.2rem;
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0;
 }
 
 /* Navigation */
 nav {
-    display: flex;
-    justify-content: center;
-    background: #333;
-    padding: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  background: #333;
+  padding: 0.75rem 0.5rem;
 }
 
 nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 1rem;
-    font-weight: bold;
-    transition: color 0.3s;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
 }
 
 nav a:hover {
-    color: #00f2fe;
+  color: #00f2fe;
 }
 
 /* Sections */
 section {
-    padding: 2rem;
-    text-align: center;
+  padding: 2rem 1rem;
+  text-align: center;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 section h2 {
-    color: #4facfe;
-    margin-bottom: 1rem;
+  color: #4facfe;
+  margin-bottom: 1rem;
+}
+
+section h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #444;
 }
 
 /* Images */
 section img {
-    margin: 10px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    transition: transform 0.3s;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+  max-width: 100%;
+  height: auto;
 }
 
 section img:hover {
-    transform: scale(1.05);
+  transform: scale(1.03);
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
 }
 
 /* Interests */
 #interests p {
-    font-size: 1.1rem;
-    background: #e0f7fa;
-    padding: 1rem;
-    border-radius: 8px;
-    display: inline-block;
-}
-
-
-header h1 {
-    margin: 0;
-    font-size: 2.5rem;
-}
-
-header p {
-    font-size: 1.2rem;
-}
-
-/* Navigation */
-nav {
-    display: flex;
-    justify-content: center;
-    background: #333;
-    padding: 0.5rem;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 1rem;
-    font-weight: bold;
-    transition: color 0.3s;
-}
-
-nav a:hover {
-    color: #00f2fe;
-}
-
-/* Sections */
-section {
-    padding: 2rem;
-    text-align: center;
-}
-
-section h2 {
-    color: #4facfe;
-    margin-bottom: 1rem;
-}
-
-/* Images */
-section img {
-    margin: 10px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    transition: transform 0.3s;
-}
-
-section img:hover {
-    transform: scale(1.05);
-}
-
-/* Interests */
-#interests p {
-    font-size: 1.1rem;
-    background: #e0f7fa;
-    padding: 1rem;
-    border-radius: 8px;
-    display: inline-block;
+  font-size: 1.1rem;
+  background: #e0f7fa;
+  padding: 1rem;
+  border-radius: 8px;
+  display: inline-block;
 }
